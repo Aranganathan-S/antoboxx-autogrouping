@@ -1,0 +1,13 @@
+# Core Phase 1 dependencies (lightweight, works on CPU without heavy ML downloads)
+numpy>=1.26,<3
+pandas>=2.1,<3
+scikit-learn>=1.4,<2
+scipy>=1.11,<2
+pytest>=8.0,<9
+
+# Local ML models (install when running with real embeddings / BERTopic / Qwen GGUF)
+# sentence-transformers>=3.0
+# bertopic>=0.16
+# umap-learn>=0.5
+# hdbscan>=0.8
+# llama-cpp-python>=0.3
